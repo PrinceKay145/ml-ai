@@ -2,7 +2,7 @@
 
 ML Engineer with production experience in NLP, LLM fine-tuning, and feature engineering at scale. MSc Data Science — MISIS (5.0 GPA).
 
-[LinkedIn](https://www.linkedin.com/in/princekay145/) · [Google Scholar](LINK) · [Resume](LINK)
+[LinkedIn](https://www.linkedin.com/in/princekay145/) · [Google Scholar](https://scholar.google.com/citations?user=2JIP1YEAAAAJ&hl=en) · [Resume](https://docs.google.com/document/d/1lPVzIx3JFjSfoJxcLVuYhAi4SirzpGaOe_fQqV1TsxI/edit?usp=sharing)
 
 ---
 
@@ -10,8 +10,8 @@ ML Engineer with production experience in NLP, LLM fine-tuning, and feature engi
 
 | Title | Year | Notes |
 |---|---|---|
-| [From Universal Understanding to Domain Mastery: Fine-tuning Linguistic Models with Contextual Embeddings and Learning Algorithms](LINK) | 2024 | Master's thesis — 3rd best thesis award |
-| [AI and Machine Learning: A Review of State-of-the-Art Trends, Global Developments, and Practical Implications](LINK) | 2024 | |
+| [From Universal Understanding to Domain Mastery: Fine-tuning Linguistic Models with Contextual Embeddings and Learning Algorithms](https://www.elibrary.ru/item.asp?id=67981074&pff=1) | 2024 | Master's thesis — 3rd best thesis award |
+| [AI and Machine Learning: A Review of State-of-the-Art Trends, Global Developments, and Practical Implications](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2JIP1YEAAAAJ&citation_for_view=2JIP1YEAAAAJ:u5HHmVD_uO8C) | 2024 | |
 
 ## Projects
 
@@ -36,4 +36,4 @@ ML Engineer with production experience in NLP, LLM fine-tuning, and feature engi
 
 *Open to ML Engineering roles. Currently building in public — more projects coming.*
 
-*See also: [main profile](https://github.com/PrinceKay145) 
+*See also: [main profile](https://github.com/PrinceKay145)*
