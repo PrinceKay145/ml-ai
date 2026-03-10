@@ -26,7 +26,7 @@ ML Engineer with production experience in NLP, LLM fine-tuning, and feature engi
 
 ## Industry Experience
 
-**LLime** — Designed LLM fine-tuning pipelines (LoRA, LLAMA 7B) and RAG systems serving 10K+ daily requests
+**LLime** — Designed LLM fine-tuning pipelines (LoRA, LLAMA 7B) and RAG systems serving 5K+ daily requests
 
 **VK** — Built gender prediction model processing 750K+ user records, reduced inference time by 30%
 
